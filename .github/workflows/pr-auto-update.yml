@@ -5,7 +5,6 @@ on:
 jobs:
   pr-auto-update:
     name: Automatic PR Updater
-    # Dependabot pushes can't read the app's secret, and Dependabot keeps its own PRs up to date
     if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     permissions: 
