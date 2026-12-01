@@ -1,6 +1,5 @@
 version: 2
 updates:
-  # Actions used in .github/workflows
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -10,7 +9,6 @@ updates:
         patterns: ["*"]
         update-types: ["minor", "patch"]
 
-  # Ruby gems in Gemfile / Gemfile.lock
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
@@ -20,8 +18,6 @@ updates:
         patterns: ["*"]
         update-types: ["minor", "patch"]
 
-  # Ruby base image in Dockerfile.
-  # When this bumps Ruby, update .ruby-version to match (Netlify reads it).
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
