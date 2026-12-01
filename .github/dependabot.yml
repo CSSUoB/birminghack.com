@@ -7,7 +7,6 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
-        update-types: ["minor", "patch"]
 
   - package-ecosystem: "bundler"
     directory: "/"
@@ -16,7 +15,6 @@ updates:
     groups:
       gems:
         patterns: ["*"]
-        update-types: ["minor", "patch"]
 
   - package-ecosystem: "docker"
     directory: "/"
@@ -25,4 +23,3 @@ updates:
     groups:
       docker:
         patterns: ["*"]
-        update-types: ["minor", "patch"]
